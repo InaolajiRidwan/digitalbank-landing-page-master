@@ -9,6 +9,7 @@
   --secondary-white: hsl(0, 100%, 100%);
 
   --font-size: 16px;
+  --overlay-background: rgba(35, 41, 70, 0.7);
 }
 
 * {
@@ -42,7 +43,7 @@ header nav ul {
 header nav ul li {
   cursor: pointer;
   color: var(--secondary-Gray-600);
-  transition: 0.3s al ease-in-out;
+  transition: 0.3s all ease-in-out;
 }
 
 header nav ul li:hover {
@@ -77,13 +78,13 @@ main .hero .section-left button {
   cursor: pointer;
 }
 
-header .cta-btn button:hover,
-main .hero .section-left button:hover {
+.cta-btn button:hover,
+.hero .section-left button:hover {
   opacity: 0.7;
 }
 
 main .hero {
-  min-height: 650px;
+  min-height: 65rem;
   display: grid;
   grid-template-columns: 1fr 1fr;
   background: var(--secondary-Gray-50);
@@ -173,7 +174,7 @@ main .details div h3 {
   color: var(--primary-blue-950);
 }
 
-main .details div p {
+.details p {
   font-size: 1.5rem;
   width: 100%;
   max-width: 20rem;
@@ -323,11 +324,6 @@ footer .footer-bottom__button {
     var(--primary-green-500),
     var(--primary-cyan-400)
   );
-  padding: 1rem 2rem;
-  color: var(--secondary-white);
-  border: none;
-  border-radius: 2rem;
-  cursor: pointer;
   color: var(--secondary-white);
   border: none;
   border-radius: 3rem;
@@ -347,7 +343,7 @@ footer .footer-bottom__copyright p {
   font-size: 1.3rem;
 }
 
-@media (max-width: 768px) {
+@media (max-width: 76.8rem) {
   header {
     padding: 2rem 4rem;
   }
@@ -396,7 +392,7 @@ footer .footer-bottom__copyright p {
   }
 }
 
-@media (max-width: 475px) {
+@media (max-width: 47.5rem) {
   header {
     padding: 1.5rem 2rem;
     position: relative;
@@ -407,13 +403,10 @@ footer .footer-bottom__copyright p {
   header .cta-btn {
     display: none;
   }
-  
-   .hamburger.hidden {
+
+  .hamburger.hidden {
     display: none;
   }
-
-
- 
 
   .close-menu.active {
     display: block;
@@ -425,11 +418,11 @@ footer .footer-bottom__copyright p {
 
   .overlay {
     display: none;
-    position: fixed;
+    position: absolute;
     inset: 6rem 0 0;
     width: 100%;
     min-height: calc(100vh - 0rem);
-    background-color: rgba(35, 41, 70, 0.7);
+    background-color: var(--overlay-background);
     z-index: 10;
   }
 
@@ -445,19 +438,16 @@ footer .footer-bottom__copyright p {
     list-style: none;
   }
 
-
   .hamburger {
     display: block;
     cursor: pointer;
   }
 
-   .mobile-nav li {
+  .mobile-nav li {
     color: var(--primary-blue-950);
     font-size: 1.6rem;
     cursor: pointer;
   }
-
-  
 
   main .hero {
     min-height: auto;
